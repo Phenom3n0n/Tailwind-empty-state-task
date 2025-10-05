@@ -1,0 +1,169 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Playwrite+AU+NSW:wght@100..400&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+  letter-spacing: -0.75px;
+  background-color: #202a44;
+  color: white;
+}
+.all-container {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  margin-top: 3rem;
+}
+.main-container {
+  width: 40%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+}
+.team-container {
+  width: fit-content;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.team-container h1 {
+  font-size: clamp(0.8rem, 0.8vw + 0.4rem, 1.5rem);
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+.team-text {
+  width: fit-content;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #444;
+  opacity: 80%;
+  margin-bottom: 1.5rem;
+}
+.team-text p {
+  font-size: 1rem;
+  font-weight: 300;
+}
+.email-input {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  column-gap: 1.5rem;
+  padding-bottom: 2rem;
+}
+input {
+  width: 100%;
+  height: 3rem;
+  outline: none;
+  border-radius: 0.8rem;
+  border: 0.5px solid #444;
+  background-color: #1c2433;
+}
+input::placeholder {
+  font-size: 1rem;
+  color: white;
+  opacity: 50%;
+  padding-left: 1rem;
+}
+button {
+  width: 10rem;
+  height: 3rem;
+  border-radius: 0.5rem;
+  background-color: #305cde;
+  outline: none;
+  border: none;
+  font-size: 1rem;
+  font-weight: 500;
+}
+.members-added-text {
+  width: fit-content;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #444;
+  opacity: 80%;
+  margin-bottom: 1.5rem;
+  padding-top: 1rem;
+}
+.members-added-text p {
+  font-size: 1rem;
+  font-weight: 300;
+}
+
+.divider {
+  width: 100%;
+  height: 1px;
+  background-color: #444;
+  opacity: 70%;
+  margin-bottom: 1.5rem;
+}
+.avatar {
+  width: 50px;
+  height: 50px;
+  border-radius: 100rem;
+}
+.avatar img {
+  width: 100%;
+  height: 100%;
+  border-radius: 100rem;
+}
+
+.team-members-and-invite {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  row-gap: 1rem;
+  padding-bottom: 1.5rem;
+}
+.team-member-and-avatar {
+  width: fit-content;
+  height: auto;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  column-gap: 1rem;
+}
+.team-member-and-avatar p {
+  font-size: 1rem;
+  font-weight: 300;
+  opacity: 70%;
+}
+.icon-invite {
+  width: fit-content;
+  height: auto;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  column-gap: 0.6rem;
+}
+.invite-text p {
+  font-size: 1rem;
+  font-weight: 500;
+}
+.material-symbols-outlined {
+  color: #ccc;
+  opacity: 70%;
+}
+#teami {
+  font-size: 3rem;
+}
